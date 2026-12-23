@@ -2,7 +2,7 @@
 This repository contains a collection of academic assignments focused on Symbolic  Machine Learning, Concept Learning, and Ensemble Methodologies. The projects explore real-world applications in Cybersecurity and Astrobiology, highlighting the strengths and limitations of classical ML algorithms. 
  
 ## 📂 Repository Structure     
- 
+  
 * **Cybersecurity Intrusion Detection (NIDS)**
     * `cybersecurity_intrusion_report.tex`: Comprehensive 8-page analysis of Decision Tree variants and Version Space constraints.
     * `decision_tree_variants.py`: Python implementation of 7 tree models (ID3, C4.5, CART, CHAID, MARS, Random Forest, GBDT).
